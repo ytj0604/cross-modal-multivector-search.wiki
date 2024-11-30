@@ -1,7 +1,3 @@
-# Multi-Vector Search on RoarGraph
-
-This is a wiki page for `Multi-Vector Search on RoarGraph`.
-
 ## Introduction
 
 In today’s world, search systems face increasingly complex challenges due to the diversity of data and user needs. Traditional single-vector search methods, while effective in many scenarios, often fall short when dealing with high-dimensional, multi-modal, or semantically rich data. This repository introduces a powerful framework for multi-vector search, designed to excel in tasks such as cross-modal retrieval, document retrieval, and more.
