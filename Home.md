@@ -38,7 +38,7 @@ Incorporates bipartite and graph-based indexing for scalable and efficient searc
 ## Getting Started
 
 To get started with this repository, explore the following sections:
-1. [Installation Guide](https://github.com/ytj0604/multivector_roargraph):
+1. [Installation Guide](https://github.com/ytj0604/multivector_roargraph?tab=readme-ov-file#getting-started--reproduce-experiments-in-the-paper):
 Step-by-step instructions to set up the repository on your machine.
 2. [Search Algorithms](https://github.com/ytj0604/multivector_roargraph/wiki/Function-SearchRoarGraph):
 Detailed documentation on the algorithms implemented in this repository.
