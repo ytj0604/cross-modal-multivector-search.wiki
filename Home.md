@@ -40,11 +40,11 @@ Incorporates bipartite and graph-based indexing for scalable and efficient searc
 To get started with this repository, explore the following sections:
 1. [Installation Guide](https://github.com/ytj0604/multivector_roargraph):
 Step-by-step instructions to set up the repository on your machine.
-2. [Search Algorithms](https://github.com/ytj0604/multivector_roargraph):
+2. [Search Algorithms](https://github.com/ytj0604/multivector_roargraph/blob/roargraph_multivector_search/src/index_bipartite.cpp):
 Detailed documentation on the algorithms implemented in this repository.
-3. [Graph Indexing](https://github.com/ytj0604/multivector_roargraph):
+3. [Graph Indexing](https://github.com/ytj0604/multivector_roargraph/blob/roargraph_multivector_search/src/index_bipartite.cpp):
 Insights into the indexing methods used for scalable search.
-4. [SearchMultiVectorOnRoarGraph](https://github.com/ytj0604/multivector_roargraph):
+4. [SearchMultiVectorOnRoarGraph](https://github.com/ytj0604/multivector_roargraph/wiki/Function-SearchMultiVectorOnRoarGraph):
 Learn about the core function powering multi-vector search.
 
 ## Contributing
