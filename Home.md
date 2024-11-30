@@ -28,8 +28,8 @@ Neural embeddings, often used in modern search systems, capture deep semantic me
 ## Core Features of This Repository
 - Multi-Vector Search Algorithms:
 Efficient implementation of graph-based search tailored for multi-vector queries.
-- Dynamic Ranked List Size:
-A novel feature that dynamically adjusts the size of the ranked list during the search process, optimizing quality and computational resources.
+- Dynamic Beam Width:
+A novel feature that dynamically adjusts the size of the priority queue (i.e., beam width) during the search process, optimizing quality and computational resources.
 - Cross-Modal Capability:
 Support for embedding-based retrieval across text, images, and other modalities.
 - Advanced Indexing:
