@@ -1,4 +1,4 @@
-# Multi-Vector Search on RoarGraph
+# Cross-Modal Multi-Vector Search
 This is a wiki page for `Multi-Vector Search on RoarGraph`.
 
 ## Introduction
